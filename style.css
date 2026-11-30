@@ -184,6 +184,9 @@ nav .assistant-nav, nav a:hover, nav a[aria-current], .footer a:hover { color: v
 .research li { border-top: 1px solid var(--edge); padding-block: 11px; font-size: .96rem; overflow-wrap: anywhere; }
 .research li:last-child { padding-bottom: 0; }
 .research small { display: block; margin-top: 4px; color: var(--muted); font-size: .83rem; }
+.research-link { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+.research-link > [aria-hidden] { color: var(--accent); font-size: 1.16rem; }
+.research-link:hover, .research-link:focus-visible { color: var(--accent); }
 .toolbox { display: flex; align-items: baseline; gap: 14px 24px; flex-wrap: wrap; margin-top: 30px; }
 .toolbox .tags { margin: 0; }
 

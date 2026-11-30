@@ -30,6 +30,10 @@
 
 更多作品包括图像风格迁移、MoveNet 姿态可视化、YOLOv8 竹签计数、手势搭积木和行人光流估计。点击站内项目卡片可查看实现过程和演示画面。[浏览项目详情](https://106.52.107.206/project-details.html)
 
+## 论文
+
+在首页「教育与研究」中点击论文标题可进入独立详情页。两篇公开论文提供研究简介和原文 PDF，毕业论文提供研究简介和关联项目演示。
+
 ## 作品问答
 
 访客可以询问项目、工作经历、教育背景或研究成果。问答服务从整理后的公开资料中检索片段，通过本机 Ollama 的 `qwen3:0.6b` 筛选相关证据，返回资料原文和站内来源。关键词未命中时，服务会继续从公开资料的标题和正文查找相近片段。[打开作品问答](https://106.52.107.206/#assistant)
@@ -63,6 +67,7 @@ python3 -B assistant/server.py
 | [`index.html`](index.html) | 简历、项目和研究内容 |
 | [`project-details.html`](project-details.html) | 项目详情、实现流程与演示截图 |
 | [`project-details.css`](project-details.css) | 项目详情页布局 |
+| [`papers/`](papers/) | 三篇论文的独立展示页 |
 | [`style.css`](style.css) | 主题、响应式布局和打印样式 |
 | [`site.js`](site.js) | Canvas 粒子背景与交互 |
 | [`assistant.js`](assistant.js) | 作品问答的浏览器交互 |
@@ -71,4 +76,4 @@ python3 -B assistant/server.py
 | [`assets/`](assets/) | 网站图标与项目演示截图 |
 | [`docs/images/`](docs/images/) | README 使用的网页截图 |
 
-部署时，将 `index.html`、`project-details.html`、`style.css`、`project-details.css`、`site.js`、`assistant.js` 和 `assets/` 放到静态站点的发布根目录。问答后端单独从 `assistant/` 运行，Nginx 使用 `deploy/` 中的路由与限流配置。
+部署时，将 `index.html`、`project-details.html`、`style.css`、`project-details.css`、`site.js`、`assistant.js`、`assets/` 和 `papers/` 放到静态站点的发布根目录。问答后端单独从 `assistant/` 运行，Nginx 使用 `deploy/` 中的路由与限流配置。
