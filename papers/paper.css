@@ -1,9 +1,19 @@
-.paper-hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-  gap: clamp(24px, 3.25vw, 48px);
-  align-items: center;
+.paper-main {
+  background-color: var(--page);
+  background-image:
+    linear-gradient(180deg, #0906151a, #09061574 var(--paper-fade-mid, 62%), var(--page) var(--paper-fade-end, 100%)),
+    linear-gradient(96deg, #090615fa 0%, #100920ee 34%, #1a0e31d4 62%, #261744b8 100%),
+    var(--paper-cover);
+  background-position: center, center, center top;
+  background-size: cover, cover, var(--paper-cover-size, cover);
+  background-repeat: no-repeat;
 }
+
+.paper-main--supply { --paper-cover: url("supply-chain-preview.webp"); }
+.paper-main--sentiment { --paper-cover: url("multimodal-sentiment-preview.webp"); }
+.paper-main--thesis { --paper-cover: url("../assets/rebar.webp"); }
+
+.paper-hero { max-width: 55rem; }
 
 .paper h1 {
   max-width: 30ch;
@@ -19,25 +29,8 @@
 .paper .button { color: var(--accent); }
 .paper .button.primary { border-color: #d2a9ff60; }
 
-.paper-preview-frame {
-  display: block;
-  padding: clamp(6px, .7vw, 10px);
-  border: 1px solid var(--edge);
-  border-radius: 16px;
-  background: radial-gradient(ellipse at top right, #3a2356, #161022 72%);
-}
-
-.paper-preview-frame:hover { border-color: var(--accent); }
-
-.paper-preview-frame img {
-  width: 100%;
-  height: auto;
-  border-radius: 4px;
-  box-shadow: 0 10px 30px #0906159c;
-}
-
-.paper-preview figcaption {
-  margin-top: 9px;
+.paper-image-credit {
+  margin-top: 12px;
   color: var(--muted);
   font-size: .84rem;
 }
@@ -73,15 +66,16 @@
 .paper-meta strong { color: var(--accent); }
 .paper-meta a { text-decoration: underline; text-underline-offset: .2em; }
 
-@media (max-width: 800px) {
-  .paper-hero { grid-template-columns: minmax(0, 1fr); }
-}
-
 @media (max-width: 675px) {
+  .paper-main {
+    --paper-fade-mid: 340px;
+    --paper-fade-end: 620px;
+    --paper-cover-size: auto 620px;
+  }
+
   .paper-layout { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media print {
-  .paper-preview-frame { padding: 8px; background: none; }
-  .paper-preview-frame img { box-shadow: none; }
+  .paper-main { background: none; }
 }
