@@ -109,6 +109,7 @@ nav .assistant-nav, nav a:hover, nav a[aria-current], .footer a:hover { color: v
 }
 .button:hover { border-color: var(--accent); background: #ccb0ff19; }
 .primary { background: #1812236b; }
+.github-button { gap: 8px; }
 
 .section {
   padding-block: clamp(60px, 8.4vw, 120px) clamp(55px, 7.5vw, 107px);
