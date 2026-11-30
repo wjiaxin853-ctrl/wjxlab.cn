@@ -9,7 +9,7 @@
   <link rel="icon" href="../assets/mark.png?v=2" type="image/png">
   <link rel="stylesheet" href="../style.css?v=5">
   <link rel="stylesheet" href="../project-details.css">
-  <link rel="stylesheet" href="paper.css">
+  <link rel="stylesheet" href="paper.css?v=2">
 </head>
 <body class="detail-page">
   <a class="skip" href="#main">跳至正文</a>
@@ -25,11 +25,19 @@
 
   <main class="detail-main" id="main">
     <article class="wrap paper" aria-labelledby="paper-title">
-      <header>
-        <p class="eyebrow">本科毕业论文 · 校优秀毕业论文</p>
-        <h1 id="paper-title">基于改进 YOLOv8 的钢筋计数检测系统</h1>
-        <p class="detail-lead">针对工业场景中的钢筋计数，研究用改进的 YOLOv8 从图像中定位钢筋端面，再根据检测结果统计根数。</p>
-        <div class="actions"><a class="button primary" href="../project-details.html#project-rebar">查看钢筋计数项目 →</a></div>
+      <header class="paper-hero">
+        <div>
+          <p class="eyebrow">本科毕业论文 · 校优秀毕业论文</p>
+          <h1 id="paper-title">基于改进 YOLOv8 的钢筋计数检测系统</h1>
+          <p class="detail-lead">针对工业场景中的钢筋计数，研究用改进的 YOLOv8 从图像中定位钢筋端面，再根据检测结果统计根数。</p>
+          <div class="actions"><a class="button primary" href="../project-details.html#project-rebar">查看钢筋计数项目 →</a></div>
+        </div>
+        <figure class="paper-preview">
+          <a class="paper-preview-frame" href="../project-details.html#project-rebar" aria-label="打开钢筋计数项目详情">
+            <img src="../assets/rebar.webp" alt="左侧为成捆钢筋端面原图，右侧为逐根标注的检测结果" width="1200" height="675">
+          </a>
+          <figcaption>关联项目演示 · 钢筋端面原图与计数结果</figcaption>
+        </figure>
       </header>
 
       <div class="paper-layout">
@@ -41,10 +49,6 @@
           <section class="paper-section">
             <h2>关联项目演示</h2>
             <p>关联的工业钢筋实时计数项目用 GAN 生成端面图像补充训练数据，引入 SCConv 并调整损失函数，将模型部署到便携式 PDA，支持仓储人员现场清点。</p>
-            <figure class="detail-figure">
-              <img src="../assets/rebar.webp" alt="左侧为成捆钢筋端面原图，右侧为逐根标注的检测结果" width="1200" height="675">
-              <figcaption>关联项目演示，展示端面原图与模型计数结果。</figcaption>
-            </figure>
           </section>
         </div>
         <aside class="paper-meta" aria-labelledby="paper-meta-title">
