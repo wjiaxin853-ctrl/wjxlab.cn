@@ -1,17 +1,37 @@
 .paper-main {
-  background-color: var(--page);
+  isolation: isolate;
+  background: var(--page);
+}
+
+.paper-main::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: -1;
+  aspect-ratio: var(--paper-cover-ratio);
   background-image:
-    linear-gradient(180deg, #0906151a, #09061574 var(--paper-fade-mid, 62%), var(--page) var(--paper-fade-end, 100%)),
+    linear-gradient(180deg, #0906151a, #09061574 62%, var(--page) 100%),
     linear-gradient(96deg, #090615fa 0%, #100920ee 34%, #1a0e31d4 62%, #261744b8 100%),
     var(--paper-cover);
-  background-position: center, center, center top;
-  background-size: cover, cover, var(--paper-cover-size, cover);
+  background-position: center top;
+  background-size: 100% 100%, 100% 100%, 100% auto;
   background-repeat: no-repeat;
 }
 
-.paper-main--supply { --paper-cover: url("supply-chain-preview.webp"); }
-.paper-main--sentiment { --paper-cover: url("multimodal-sentiment-preview.webp"); }
-.paper-main--thesis { --paper-cover: url("../assets/rebar.webp"); }
+.paper-main--supply {
+  --paper-cover: url("supply-chain-preview.webp");
+  --paper-cover-ratio: 846 / 262;
+}
+
+.paper-main--sentiment {
+  --paper-cover: url("multimodal-sentiment-preview.webp");
+  --paper-cover-ratio: 1022 / 386;
+}
+
+.paper-main--thesis {
+  --paper-cover: url("../assets/rebar.webp");
+  --paper-cover-ratio: 1200 / 675;
+}
 
 .paper-hero { max-width: 55rem; }
 
@@ -67,15 +87,10 @@
 .paper-meta a { text-decoration: underline; text-underline-offset: .2em; }
 
 @media (max-width: 675px) {
-  .paper-main {
-    --paper-fade-mid: 340px;
-    --paper-fade-end: 620px;
-    --paper-cover-size: auto 620px;
-  }
-
   .paper-layout { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media print {
   .paper-main { background: none; }
+  .paper-main::before { content: none; }
 }
