@@ -12,6 +12,60 @@
     "text": "作品包括工业钢筋实时计数、EasyPPT 手势交互、手写数字识别，以及图像风格迁移、MoveNet 姿态可视化、竹签计数、手势搭积木和行人光流估计。"
   },
   {
+    "title": "GitHub 项目",
+    "href": "#github-projects",
+    "keywords": ["github 项目", "github 仓库", "公开仓库", "开源项目", "代码仓库"],
+    "text": "王佳鑫网站的 GitHub 项目区收录 dwg2image、ODA_Converter、Paddle-VL 文档解析实验、DeepSeek Agent Lab、北交大 3D 云展厅、isaccsmi、UnarchiverX 和 MNIST CNN 分类练习。每个项目均可从网站打开对应仓库。"
+  },
+  {
+    "title": "dwg2image",
+    "href": "#project-dwg2image",
+    "keywords": ["dwg2image", "pypi", "dwg 解码", "dwg转图片"],
+    "text": "dwg2image 提供实验性的 Python DWG 解码器，可读取部分版本的图纸、基础实体与图层，输出 DXF 或 PNG，已发布到 PyPI。"
+  },
+  {
+    "title": "ODA_Converter",
+    "href": "#project-oda-converter",
+    "keywords": ["oda_converter", "oda", "cad批处理", "dwg转pdf"],
+    "text": "ODA_Converter 在 Linux 上通过 ODA File Converter 批量将 DWG 转为 DXF，再用 ezdxf 导出 PNG 或 PDF。"
+  },
+  {
+    "title": "Paddle-VL 文档解析实验",
+    "href": "#project-paddle-vl",
+    "keywords": ["paddle-vl 项目", "paddle-vl 仓库", "paddleocr-vl", "ocr 脚本", "文档解析实验"],
+    "text": "Paddle-VL 仓库包含 PaddleOCR-VL、DeepSeek-OCR-2、GLM-OCR 和 Qwen-VL 的推理脚本。PaddleOCR-VL 的 CPU 脚本记录解析耗时和平均内存占用，并导出 JSON 与 Markdown。"
+  },
+  {
+    "title": "DeepSeek Agent Lab",
+    "href": "#project-deepseek-agent-lab",
+    "keywords": ["deepseek agent lab", "deepseek-agent-lab", "react agent", "agent实验"],
+    "text": "DeepSeek Agent Lab 用 Python 标准库实现 ReAct 循环、工具注册和多轮记忆，支持保存会话和无需 API 密钥的离线演示。"
+  },
+  {
+    "title": "北交大 3D 云展厅",
+    "href": "#project-openvgal",
+    "keywords": ["openvgal", "云展厅", "3d展厅", "babylonjs"],
+    "text": "北交大 3D 云展厅是基于 OpenVGal 制作的校园与校史非官方展示，包含八个展项，支持自由漫游、定位展板和浏览器语音导览。"
+  },
+  {
+    "title": "isaccsmi",
+    "href": "#project-isaac-sim",
+    "keywords": ["isaccsmi", "isaac sim", "铁路仿真", "火车仿真", "合成数据"],
+    "text": "isaccsmi 整理了 Isaac Sim 的火车场景检查、运动轨迹与合成数据导出脚本，可导出 RGB 图像、深度图和相机参数。"
+  },
+  {
+    "title": "UnarchiverX",
+    "href": "#project-unarchiverx",
+    "keywords": ["unarchiverx", "toolunrar", "批量解压", "嵌套解压", "压缩包"],
+    "text": "UnarchiverX 基于 Mario-Hero 的 toolUnRar 扩展，增加嵌套解压层数配置和日志，支持 ZIP、RAR、7z 等压缩包。"
+  },
+  {
+    "title": "MNIST CNN 分类练习",
+    "href": "#project-mnist-cnn",
+    "keywords": ["mnist cnn", "卷积手写数字", "mnist分类", "cnn分类"],
+    "text": "GitHub 上的 MNIST 练习用 PyTorch 卷积神经网络做手写数字分类，包含训练脚本、Jupyter Notebook 和预测工具。"
+  },
+  {
     "title": "深信服 · 文档解析",
     "href": "#sangfor",
     "keywords": ["深信服", "sangfor", "ocr", "文件解析", "文档解析", "文档智能", "提速", "cpu", "50秒", "18秒", "ppstructure", "paddlevlm", "deepseekocr"],
