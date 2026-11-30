@@ -1,39 +1,9 @@
-.paper-main {
-  isolation: isolate;
-  background: var(--page);
+.paper-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(24px, 3.25vw, 48px);
+  align-items: center;
 }
-
-.paper-main::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  z-index: -1;
-  aspect-ratio: var(--paper-cover-ratio);
-  background-image:
-    linear-gradient(180deg, #0906151a, #09061574 62%, var(--page) 100%),
-    linear-gradient(96deg, #090615fa 0%, #100920ee 34%, #1a0e31d4 62%, #261744b8 100%),
-    var(--paper-cover);
-  background-position: center top;
-  background-size: 100% 100%, 100% 100%, 100% auto;
-  background-repeat: no-repeat;
-}
-
-.paper-main--supply {
-  --paper-cover: url("supply-chain-preview.webp");
-  --paper-cover-ratio: 846 / 262;
-}
-
-.paper-main--sentiment {
-  --paper-cover: url("multimodal-sentiment-preview.webp");
-  --paper-cover-ratio: 1022 / 386;
-}
-
-.paper-main--thesis {
-  --paper-cover: url("../assets/rebar.webp");
-  --paper-cover-ratio: 1200 / 675;
-}
-
-.paper-hero { max-width: 55rem; }
 
 .paper h1 {
   max-width: 30ch;
@@ -49,8 +19,25 @@
 .paper .button { color: var(--accent); }
 .paper .button.primary { border-color: #d2a9ff60; }
 
-.paper-image-credit {
-  margin-top: 12px;
+.paper-preview-frame {
+  display: block;
+  padding: clamp(6px, .7vw, 10px);
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: radial-gradient(ellipse at top right, #3a2356, #161022 72%);
+}
+
+.paper-preview-frame:hover { border-color: var(--accent); }
+
+.paper-preview-frame img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 10px 30px #0906159c;
+}
+
+.paper-preview figcaption {
+  margin-top: 9px;
   color: var(--muted);
   font-size: .84rem;
 }
@@ -86,11 +73,15 @@
 .paper-meta strong { color: var(--accent); }
 .paper-meta a { text-decoration: underline; text-underline-offset: .2em; }
 
+@media (max-width: 800px) {
+  .paper-hero { grid-template-columns: minmax(0, 1fr); }
+}
+
 @media (max-width: 675px) {
   .paper-layout { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media print {
-  .paper-main { background: none; }
-  .paper-main::before { content: none; }
+  .paper-preview-frame { padding: 8px; background: none; }
+  .paper-preview-frame img { box-shadow: none; }
 }
