@@ -47,8 +47,8 @@
             <div class="detail-summary">
               <p class="eyebrow">国家级大学生创新创业训练计划</p>
               <h2 id="rebar-title">工业钢筋实时计数</h2>
-              <p class="detail-lead">把钢筋端面检测部署到便携式 PDA，供仓储人员在现场核验钢筋数量。</p>
-              <ul class="tags" aria-label="技术栈"><li>PyTorch</li><li>YOLOv8</li><li>SCConv</li></ul>
+              <p class="detail-lead">2024.06 — 2025.06 · 项目负责人。把钢筋端面检测部署到便携式 PDA，供仓储人员现场核验钢筋数量。</p>
+              <ul class="tags" aria-label="技术栈"><li>PyTorch</li><li>YOLOv8</li><li>LSGA</li><li>SCConv</li></ul>
             </div>
             <figure class="detail-figure">
               <img src="assets/rebar.webp" alt="并排的钢筋端面原图与带编号的检测结果" width="1200" height="675">
@@ -58,7 +58,7 @@
           <div class="detail-notes">
             <section>
               <h3>实现</h3>
-              <p>以 PyTorch 搭建模块化检测框架，用 GAN 生成钢筋端面图像补充训练数据。在 YOLOv8 中引入轻量高斯注意力和 SCConv，并调整损失函数，处理端面粘连与尺寸差异。</p>
+              <p>独立搭建支持替换骨干网络的 PyTorch 检测框架，构建包含 500 余张钢筋端面图像的数据集，并用 GAN 生成图像补充训练样本。在 YOLOv8 中引入轻量自高斯注意力和 SCConv，调整损失函数以处理端面粘连与尺寸差异。</p>
             </section>
             <section>
               <h3>结果</h3>
@@ -68,6 +68,7 @@
                 <div><dt>单帧推理</dt><dd>&lt;50 ms</dd></div>
               </dl>
               <p>项目用于某建筑公司的仓储管理，人工巡检效率提升 90%。</p>
+              <div class="actions"><a class="button" href="honors.html#software-innovation-2024">查看 EasyCheck 参赛获奖证明</a></div>
             </section>
           </div>
         </article>
@@ -88,7 +89,7 @@
           <div class="detail-notes">
             <section>
               <h3>实现</h3>
-              <p>把 PowerPoint 文件转换为逐页图片，用 MediaPipe 跟踪摄像头画面中的手部关键点，通过 OpenCV 绘制交互反馈。识别到的手势可映射为上一页、下一页、连续翻页和批注等操作。</p>
+              <p>负责 PPT 上传流程、交互逻辑和手势映射。系统把演示文件转换为逐页图片，用 MediaPipe 跟踪摄像头画面中的手部关键点，通过 OpenCV 绘制交互反馈。识别到的手势可映射为翻页、连续翻页和画面批注等操作。</p>
             </section>
             <section>
               <h3>结果</h3>

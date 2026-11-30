@@ -139,6 +139,10 @@
           </a>
         </article>
       </div>
+      <div class="toolbox" id="project-rail-tools">
+        <h3>进行中的项目</h3>
+        <p>铁路工具机上下线清点 · 项目负责人 · 2026.07 至今</p>
+      </div>
     </section>
 
     <section class="wrap section" id="experience" aria-labelledby="experience-title">
@@ -157,13 +161,14 @@
           <div>
             <p class="company">深信服科技</p>
             <h3>AI 算法开发工程师</h3>
-            <p>参与 DSP 数据安全产品迭代。将办公文档和图像解析为结构化数据，支持敏感数据识别与分类分级。</p>
+            <p>参与 DSP 数据安全产品迭代，负责非结构化数据分类分级平台的文件解析和 Web 模块。</p>
             <ul class="highlights">
-              <li>优化 PP-StructureV3 OCR 流程，增加图片识别流水线，将单文件 CPU 解析耗时从 50 秒缩短至 18 秒。</li>
+              <li>将办公文档和图片解析为结构化 JSON，完成文本切片和敏感数据初筛。优化解析流程后，单文件 CPU 耗时从 50 秒缩短至 18 秒。</li>
               <li>建设 MongoDB 数据管理与并行标注流程，敏感数据标注效率提升 150%。</li>
+              <li>参与数据安全模型的提示词调优、LoRA 微调和 vLLM 部署，项目评估中的静态与动态标签识别率从 69.2% 提升到 90.1%。</li>
               <li>用 Prometheus 和 Grafana 做业务监控，开发 MCP 工具和 Agent 工作流，参与 OCR 与多模态模型评测。</li>
             </ul>
-            <ul class="tags" aria-label="技术栈"><li>OCR</li><li>MongoDB</li><li>Prometheus</li><li>MCP</li></ul>
+            <ul class="tags" aria-label="技术栈"><li>OCR</li><li>MongoDB</li><li>LoRA</li><li>vLLM</li><li>Prometheus</li><li>MCP</li></ul>
           </div>
         </article>
         <article class="experience" id="cgn">
@@ -173,9 +178,9 @@
             <h3>CV 算法工程师 · 实习</h3>
             <p>负责智能巡检中的视觉算法开发，从数据处理和模型调优做到无人机、巡检机器人端部署。</p>
             <ul class="highlights">
-              <li>训练 YOLOv11 光伏板故障分割模型，mAP50 达 92%，热斑漏检率低于 5%，无人机端推理达到 25 FPS 以上。</li>
-              <li>构建 6,800 张施工姿态数据集，评估模型 mAPpose 达 78%。</li>
-              <li>结合关键点检测、透视矫正与 PaddleOCR 读取表盘，准确率达 81.2%，单次耗时 62 ms。</li>
+              <li>训练并压缩 YOLOv11 光伏板故障分割模型，mAP50 达 92%，热斑漏检率低于 5%，无人机端推理达到 25 FPS 以上。</li>
+              <li>对施工视频抽帧和去重，构建含 6,800 张图像的施工姿态数据集，评估模型 mAPpose 达 78%。</li>
+              <li>用 YOLO 检测表盘和关键点，经过透视矫正后用 PaddleOCR 读取量程，再按指针角度换算读数。通过 API 集成到巡检机器人，准确率达 81.2%，单次耗时 62 ms。</li>
             </ul>
             <ul class="tags" aria-label="技术栈"><li>YOLOv11</li><li>姿态估计</li><li>PaddleOCR</li><li>边缘部署</li></ul>
           </div>
@@ -185,7 +190,7 @@
           <div>
             <p class="company">中科蓝海（天津）测试股份有限公司</p>
             <h3>宣传部 · 实习</h3>
-            <p>参与数据可视化、数据分析报告和编程科普活动设计。</p>
+            <p>使用 Tableau 做业务数据可视化，撰写 12 份分析报告。参与策划 Python 入门和机器学习基础科普活动，累计覆盖 500 余人次。</p>
           </div>
         </article>
       </div>
@@ -202,7 +207,7 @@
           <div class="record">
             <p class="date">2025.09 入学</p>
             <h4>北京交通大学</h4>
-            <p>人工智能 · 硕士</p>
+            <p>人工智能 · 非全日制硕士在读</p>
           </div>
           <div class="record">
             <p class="date">2021.09 — 2025.06</p>
@@ -223,15 +228,18 @@
           <h3>校园经历与荣誉</h3>
           <ul class="research">
             <li>曾任学院科协主席和华为云工作室负责人。<small>截至 2023 年 11 月策划组织 14 场活动，累计 1,241 人次</small></li>
-            <li>2023 年“互联网+”大学生创新创业大赛红旅赛道国赛铜奖<small>项目第二负责人</small></li>
+            <li><a class="research-link" href="honors.html#internet-plus-2023"><span>中国国际大学生创新大赛（2023）国赛铜奖<small>送炭蜂 · 红旅赛道 · 项目第二负责人</small></span><span aria-hidden="true">→</span></a></li>
+            <li><a class="research-link" href="honors.html#challenge-cup-2023"><span>2023 年“挑战杯”天津市大学生课外学术科技作品竞赛一等奖<small>无界——高空辅助作业机器人</small></span><span aria-hidden="true">→</span></a></li>
+            <li><a class="research-link" href="honors.html#software-innovation-2024"><span>第十七届全国大学生软件创新大赛华北赛区二等奖<small>2024 年</small></span><span aria-hidden="true">→</span></a></li>
             <li>2023 年全国大学生电子设计竞赛天津赛区二等奖</li>
           </ul>
+          <div class="actions"><a class="button primary" href="honors.html">查看竞赛与获奖证明</a></div>
         </div>
       </div>
       <div class="toolbox" id="skills">
         <h3>技术栈</h3>
         <ul class="tags" aria-label="技术栈">
-          <li>Python</li><li>Go</li><li>PyTorch</li><li>TensorFlow</li><li>PaddlePaddle</li><li>Transformer</li><li>Linux</li><li>Git</li><li>Docker</li><li>Kubernetes</li><li>TensorRT</li><li>Ollama</li>
+          <li>Python</li><li>Go</li><li>PyTorch</li><li>TensorFlow</li><li>PaddlePaddle</li><li>Transformer</li><li>LoRA</li><li>vLLM</li><li>Linux</li><li>Git</li><li>Docker</li><li>Kubernetes</li><li>TensorRT</li><li>Ollama</li>
         </ul>
       </div>
     </section>

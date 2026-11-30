@@ -1,0 +1,105 @@
+.honors-main {
+  min-height: calc(100svh - var(--header-height));
+  padding-block: clamp(56px, 8vw, 108px);
+  background: radial-gradient(ellipse at 85% 0%, #2c173f 0%, transparent 42rem);
+}
+
+.honors-main .section-heading h1 {
+  margin-top: 9px;
+  font-size: clamp(2.6rem, 6vw, 4.55rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.honors-back { color: var(--accent); }
+
+.honors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.5vw, 29px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.honor-card {
+  min-width: 0;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: var(--panel);
+}
+
+.honor-card:target {
+  border-color: var(--accent);
+}
+
+.honor-card > a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.honor-certificate {
+  display: grid;
+  flex: none;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  padding: clamp(11px, 2vw, 19px);
+  border-bottom: 1px solid var(--edge);
+  border-radius: 15px 15px 0 0;
+  background: #21152d;
+}
+
+.honor-certificate img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.honor-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(16px, 2.5vw, 23px);
+}
+
+.honor-copy h2 {
+  margin-top: 7px;
+  font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+  line-height: 1.4;
+}
+
+.honor-copy .honor-note {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.honor-open {
+  margin-top: auto;
+  padding-top: 13px;
+  color: var(--accent);
+  font-size: .86rem;
+}
+
+.honor-card > a:is(:hover, :focus-visible) .honor-open {
+  text-decoration: underline;
+  text-underline-offset: .24em;
+}
+
+@media (max-width: 850px) {
+  .honors-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .honors-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media print {
+  .honors-main { min-height: 0; padding: 0; background: none; }
+  .honor-card { break-inside: avoid; }
+  .honor-certificate { background: none; }
+  .honor-open { display: none; }
+}
