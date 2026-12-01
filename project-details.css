@@ -90,6 +90,8 @@
 
 .detail-figure a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
 
+.detail-gallery { margin-top: clamp(22px, 4vw, 45px); }
+
 .detail-notes {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -125,6 +127,7 @@
   .detail-list:has(> .project-detail:target) > .project-detail:not(:target) { display: none; }
   .detail-list > .project-detail:target { margin-top: 0; }
 
+  .detail-main:has(#project-720-gallery:target) a[href="#project-720-gallery"],
   .detail-main:has(#project-rebar:target) a[href="#project-rebar"],
   .detail-main:has(#project-easyppt:target) a[href="#project-easyppt"],
   .detail-main:has(#project-digits:target) a[href="#project-digits"],

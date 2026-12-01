@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090615">
-  <meta name="description" content="了解王佳鑫八个计算机视觉作品的实现过程、演示画面与项目结果。">
+  <meta name="description" content="了解王佳鑫的计算机视觉、交互应用与三维展厅作品，查看实现过程及演示画面。">
   <title>项目详情 · 王佳鑫 · WJX LAB</title>
   <link rel="icon" href="assets/mark.png?v=2" type="image/png">
   <link rel="stylesheet" href="style.css?v=4">
-  <link rel="stylesheet" href="project-details.css">
+  <link rel="stylesheet" href="project-details.css?v=2">
 </head>
 <body class="detail-page" id="top">
   <a class="skip" href="#detail-index">跳至作品索引</a>
@@ -30,6 +30,7 @@
       <div class="detail-index" id="detail-index" tabindex="-1">
         <h1>项目详情</h1>
         <nav aria-label="选择作品" class="detail-links">
+          <a href="#project-720-gallery">三航院云展厅</a>
           <a href="#project-rebar">钢筋实时计数</a>
           <a href="#project-easyppt">EasyPPT</a>
           <a href="#project-digits">手写数字识别</a>
@@ -42,6 +43,45 @@
       </div>
 
       <div class="detail-list">
+        <article class="project-detail" id="project-720-gallery" aria-labelledby="gallery-title" tabindex="-1">
+          <div class="detail-hero">
+            <div class="detail-summary">
+              <p class="eyebrow">Blender · 360° 全景</p>
+              <h2 id="gallery-title">三航院云展厅 · 四厅联展</h2>
+              <p class="detail-lead">为港航主题搭建四个连通展厅。访客可以在全景中旋转视角，通过场景列表或画面热点在展厅与展板之间切换。</p>
+              <div class="actions"><a class="button primary" href="https://www.720yun.com/vr/e4djegtnka3">在 720 云在线参观 <span aria-hidden="true">↗</span></a></div>
+            </div>
+            <figure class="detail-figure">
+              <img src="assets/720-gallery/intro.webp" alt="港航序厅中央陈列港口沙盘，墙上显示码头与参观路线" width="1440" height="810" loading="lazy">
+              <figcaption>港航序厅 · Blender 渲染预览</figcaption>
+            </figure>
+          </div>
+          <div class="detail-notes">
+            <section>
+              <h3>建模与布展</h3>
+              <p>在同一个 Blender 场景里搭建四厅，用独立集合组织展品。展墙图片按编号替换，展板、标签和展柜可在模型中编辑。预览中的展陈资料用于布展示意。</p>
+            </section>
+            <section>
+              <h3>全景导览</h3>
+              <p>用 Blender 渲染各厅全景，在 720 云设置场景切换和展板近景热点。线上作品包含港航序厅、工程成果厅、企业历程厅和荣誉厅。</p>
+            </section>
+          </div>
+          <div class="project-grid detail-gallery" role="group" aria-label="其他三厅渲染预览">
+            <figure class="detail-figure">
+              <img src="assets/720-gallery/engineering.webp" alt="工程成果厅的跨海大桥模型与项目展板" width="1440" height="810" loading="lazy">
+              <figcaption><span>工程成果厅</span><a href="https://commons.wikimedia.org/wiki/File:Yangshan_Intermodal_Container_Port.JPG">洋山港照片来源</a></figcaption>
+            </figure>
+            <figure class="detail-figure">
+              <img src="assets/720-gallery/history.webp" alt="企业历程厅墙面的时间线与历史照片展板" width="1440" height="810" loading="lazy">
+              <figcaption>企业历程厅</figcaption>
+            </figure>
+            <figure class="detail-figure">
+              <img src="assets/720-gallery/honors.webp" alt="荣誉厅的奖杯展柜和荣誉与资质展墙" width="1440" height="810" loading="lazy">
+              <figcaption>荣誉厅</figcaption>
+            </figure>
+          </div>
+        </article>
+
         <article class="project-detail" id="project-rebar" aria-labelledby="rebar-title" tabindex="-1">
           <div class="detail-hero">
             <div class="detail-summary">

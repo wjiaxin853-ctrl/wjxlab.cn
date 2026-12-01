@@ -30,6 +30,8 @@
 
 更多作品包括图像风格迁移、MoveNet 姿态可视化、YOLOv8 竹签计数、手势搭积木和行人光流估计。点击站内项目卡片可查看实现过程和演示画面。[浏览项目详情](https://106.52.107.206/project-details.html)
 
+三航院云展厅用 Blender 搭建港航序厅、工程成果厅、企业历程厅和荣誉厅，并通过 720 云发布 360° 全景导览。 [查看四厅渲染图](https://106.52.107.206/project-details.html#project-720-gallery) · [在线参观](https://www.720yun.com/vr/e4djegtnka3)
+
 ## GitHub 项目
 
 展示 CAD 图纸解析、文档 OCR、Agent 实验、3D 展厅、铁路仿真等八个公开项目，附技术简介和仓库链接。 [浏览 GitHub 项目](https://106.52.107.206/#github-projects)
